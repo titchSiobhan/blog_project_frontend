@@ -33,6 +33,7 @@ const { postId } = useParams();
   console.log(data)
   return (
     <div>
+      {data.length === 0 && <p>No posts available.</p>}
       {data.map((post) => (
         <div key={post.id} className="post" onClick={() => sendToPost(post.id) } >
           <div>

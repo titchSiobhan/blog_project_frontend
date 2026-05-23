@@ -29,7 +29,7 @@ export function UserProvider({ children }) {
     const token = localStorage.getItem("token");
     if(!token) return;
     try {
-        const response = await authFetch("http://localhost:3000/api/me");
+        const response = await authFetch("https://top-blog-project-7mom.onrender.com/api/me");
         const data = await response.json();
 
         // FIX: unwrap the user object
